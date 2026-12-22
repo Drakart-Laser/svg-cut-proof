@@ -1,0 +1,34 @@
+{
+  "scale": {
+    "version": "knolo-verified-answer-v1",
+    "bundleSha256": "sha256-cdba1cd6201ae91070de6a2f4e0e4a1a8ddb9b6d3261811af73831cef141516c",
+    "pack": {
+      "byteSha256": "9f6effa26f9853a0766e61a4a667b0e270c604c405afbf327313380d8b25cb1c",
+      "stateRoot": "sha256-3cbeb8d937b19cab06d37d814e29897ffd4234a5bb3e474da114e89d5beefbbe"
+    }
+  },
+  "duplicate": {
+    "version": "knolo-verified-answer-v1",
+    "bundleSha256": "sha256-e03851875601b5fb7e722a0d7367dca1d0dc3f92dbafaaa8d1ad39f0592d7ff7",
+    "pack": {
+      "byteSha256": "9f6effa26f9853a0766e61a4a667b0e270c604c405afbf327313380d8b25cb1c",
+      "stateRoot": "sha256-3cbeb8d937b19cab06d37d814e29897ffd4234a5bb3e474da114e89d5beefbbe"
+    }
+  },
+  "scope": {
+    "version": "knolo-verified-answer-v1",
+    "bundleSha256": "sha256-861140db6103d6c9a806d309a46057efa92a202cf0af0062df83a7b11e87fcbe",
+    "pack": {
+      "byteSha256": "9f6effa26f9853a0766e61a4a667b0e270c604c405afbf327313380d8b25cb1c",
+      "stateRoot": "sha256-3cbeb8d937b19cab06d37d814e29897ffd4234a5bb3e474da114e89d5beefbbe"
+    }
+  },
+  "contract": {
+    "version": "knolo-verified-answer-v1",
+    "bundleSha256": "sha256-15a3398e45ecdc75e055301987ae71296c8e47f0e78189a0ed1b298b21238c36",
+    "pack": {
+      "byteSha256": "9f6effa26f9853a0766e61a4a667b0e270c604c405afbf327313380d8b25cb1c",
+      "stateRoot": "sha256-3cbeb8d937b19cab06d37d814e29897ffd4234a5bb3e474da114e89d5beefbbe"
+    }
+  }
+}

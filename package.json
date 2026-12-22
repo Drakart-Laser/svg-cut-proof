@@ -1,0 +1,12 @@
+{
+  "name": "svg-cut-proof",
+  "version": "1.0.0",
+  "private": true,
+  "license": "Apache-2.0",
+  "description": "Check physical scale and duplicate outlines in a small, explicit subset of SVG. Cite the rules behind each decision.",
+  "type": "module",
+  "engines": {"node": ">=22"},
+  "scripts": {"test": "node --test test/*.test.mjs", "demo": "node demo.mjs", "check": "node check.mjs"},
+  "dependencies": {"saxes": "6.0.0"},
+  "devDependencies": {"@knolo/cli":"6.2.11","@knolo/mcp":"0.2.4"}
+}

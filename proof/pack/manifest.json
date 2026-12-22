@@ -1,0 +1,11 @@
+{
+  "format": "knolo-skill-pack-v1",
+  "name": "svg-cut-proof",
+  "description": "Explain outline dimensions and repeated straight edges in standalone SVG drawings.",
+  "skillSha256": "d2eb24ccee339ee1477b709916a0e8415f59b1edaff4a3db712307df950db3b0",
+  "policySha256": "4030fa6f56e1b11da590d3b333bee10d66ff02fe095120f52a48bdac4014934e",
+  "image": {
+    "sha256": "9f6effa26f9853a0766e61a4a667b0e270c604c405afbf327313380d8b25cb1c",
+    "stateRoot": "sha256-3cbeb8d937b19cab06d37d814e29897ffd4234a5bb3e474da114e89d5beefbbe"
+  }
+}

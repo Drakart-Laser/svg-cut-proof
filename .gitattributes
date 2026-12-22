@@ -1,0 +1,4 @@
+* text=auto eol=lf
+rules/*.md text eol=lf
+proof/** text eol=lf
+proof/**/*.v5 binary

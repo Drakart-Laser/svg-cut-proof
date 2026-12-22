@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "default": "deny",
+  "rules": [
+    {
+      "effect": "allow",
+      "action": "query",
+      "principal": "skill:svg-cut-proof",
+      "kind": "chunk"
+    },
+    {
+      "effect": "allow",
+      "action": "read",
+      "principal": "skill:svg-cut-proof",
+      "kind": "chunk"
+    }
+  ]
+}
